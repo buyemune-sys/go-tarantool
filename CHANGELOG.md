@@ -28,6 +28,9 @@ Versioning](http://semver.org/spec/v2.0.0.html) except to the first release.
   between pools (for example, between geo-replicated clusters). The
   `x/pool/pooltest` package provides fake instances to test code that uses
   the pool without Tarantool. Their API may change in any release.
+- Add the experimental `x/pool/poolprom` module: a Prometheus collector for
+  `x/pool` pools. It is a separate Go module, so go-tarantool itself does
+  not depend on the Prometheus client.
 
 ### Changed
 
