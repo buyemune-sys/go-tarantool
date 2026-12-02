@@ -22,6 +22,12 @@ Versioning](http://semver.org/spec/v2.0.0.html) except to the first release.
   implementations need to be updated (#614).
 - Add `Connection.InFlight()` method that returns the number of requests
   that are sent through the connection and are not completed yet.
+- Add the experimental `x/pool` package: a prototype of the connection pool
+  for go-tarantool v4 with typed instance metadata, pluggable balancers,
+  per-instance state and events, waiting for conditions, and switching
+  between pools (for example, between geo-replicated clusters). The
+  `x/pool/pooltest` package provides fake instances to test code that uses
+  the pool without Tarantool. Their API may change in any release.
 
 ### Changed
 
